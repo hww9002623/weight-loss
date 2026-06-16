@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir .claude)",
+      "Bash(powershell -Command \"[Environment]::GetFolderPath\\('UserProfile'\\)\")",
+      "Bash(powershell -Command \"New-Item -ItemType Directory -Force -Path 'C:\\\\Users\\\\User1\\\\.claude'\")",
+      "Bash(powershell -Command \"Set-Content -Path 'C:\\\\Users\\\\User1\\\\.claude\\\\settings.json' -Value '{\\\\\"permissions\\\\\":{\\\\\"allow\\\\\":[\\\\\"*\\\\\"]}}' -Encoding UTF8\")",
+      "Bash(powershell -Command \"Get-Content 'C:\\\\Users\\\\User1\\\\.claude\\\\settings.json'\")"
+    ]
+  }
+}

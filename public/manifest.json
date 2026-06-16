@@ -1,0 +1,19 @@
+{
+  "name": "流动的身体 - 减脂增肌课程",
+  "short_name": "流动的身体",
+  "description": "零基础友好的减脂增肌课程，从底层理解身体，系统构建知识与训练体系。",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2efe8",
+  "theme_color": "#c74a3a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
